@@ -13,7 +13,7 @@ catalog:
   '@swc/jest': ^0.2.39
   '@types/express': ^5.0.6
   '@types/jest': ^30.0.0
-  '@types/node': ^24.19.2
+  '@types/node': ^24.19.4
   '@types/supertest': ^6.0.3
   '@typescript-eslint/eslint-plugin': ^8.72.0
   '@typescript-eslint/parser': ^8.72.0
